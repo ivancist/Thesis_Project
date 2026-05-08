@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Checkpoints (binary, large — regenerate with train.py)
+checkpoints/
+
+# TensorBoard logs
+runs/
+
+# Generated GIFs (demo GIFs live in docs/)
+gifs_test/
+gifs_eval/
+
+# Maps test subset
+maps_test/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
